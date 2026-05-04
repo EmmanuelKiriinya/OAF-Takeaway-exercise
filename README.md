@@ -497,15 +497,15 @@ The 10% prepayment fee trial has demonstrated clear benefits in reducing default
 
 The following visualizations are available in the Jupyter notebook:
 1. **Figure 1**: Trial vs Control Comparison (Qualification, Repayment, Default Rates)
-![trial vs control](visualizations\trial_vs_control_comparison.png)
+![trial vs control](/visualizations/trial_vs_control_comparison.png)
 2. **Figure 2**: Trial Districts Year-over-Year Analysis
-![trial districts yoy](visualizations\trial_districts_yoy.png)
+![trial districts yoy](/visualizations/trial_districts_yoy.png)
 3. **Figure 3**: Revenue and Defaulted Amount Comparison
-![revenue and default comparison](visualizations\revenue_default_comparison.png)
+![revenue and default comparison](/visualizations/revenue_default_comparison.png)
 4. **Figure 4**: All Districts Comparison (2020)
-![All districts comparison](visualizations\all_districts_2020.png)
+![All districts comparison](/visualizations/all_districts_2020.png)
 5. **Figure 5**: Year-over-Year Changes Summary
-![yoy_changes](visualizations\yoy_changes.png)
+![yoy_changes](/visualizations/yoy_changes.png)
 ---
 
 *Report Prepared: May 2026*
